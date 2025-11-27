@@ -1,0 +1,39 @@
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+...                 print("No logs.")
+...             else:
+...                 for l in logs:
+...                     print(f"{l['date']} | {l['hours']}h")
+...
+...         elif choice == "5":
+...             print("\n=== Sleep Tips ===")
+...             print("1. Sleep/wake at the same time every day.")
+...             print("2. Avoid phones before bedtime.")
+...             print("3. Keep your room dark and quiet.")
+...             print("4. Avoid caffeine before bed.")
+...             print("5. Exercise regularly (but not right before bed).")
+...
+...         elif choice == "6":
+...             sec = input("Seconds before reminder: ")
+...             try:
+...                 sec = int(sec)
+...                 print("Reminder set...")
+...                 time.sleep(sec)
+...                 print("Time to sleep!")
+...             except:
+...                 print("Invalid input.")
+...
+...         elif choice == "7":
+...             print("Logged out.")
+...             current_user = None
+...
+...         else:
+...             print("Invalid choice.")
+...
+
+=== MAIN MENU ===
+1. Register
+2. Login
+3. Help
+4. Exit
+Choose:
